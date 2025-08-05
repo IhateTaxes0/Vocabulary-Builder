@@ -1,0 +1,27 @@
+[
+  {
+    "language1": "Hello",
+    "language2": "Xin chào",
+    "language3": "こんにちは"
+  },
+  {
+    "language1": "Thank you",
+    "language2": "Cảm ơn",
+    "language3": "ありがとう"
+  },
+  {
+    "language1": "Goodbye",
+    "language2": "Tạm biệt",
+    "language3": "さようなら"
+  },
+  {
+    "language1": "Yes",
+    "language2": "Vâng",
+    "language3": "はい"
+  },
+  {
+    "language1": "No",
+    "language2": "Không",
+    "language3": "いいえ"
+  }
+]
